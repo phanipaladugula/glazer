@@ -296,3 +296,5 @@ together, the [design spec](docs/design/README.md) covers the interface, and the
 
 Glazer is released under the [MIT License](LICENSE). The README figure is drawn with an
 isometric kit from the Anatomy skill, also MIT ([details](docs/figure/README.md)).
+
+This is for testing Orca bots.
